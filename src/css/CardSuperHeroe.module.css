@@ -1,0 +1,57 @@
+.cardHero {
+    background: rgba(10, 10, 10, 0.9);
+    border: 1px solid #ffcc00;
+    box-shadow: 0 0 15px #ffcc00aa;
+    border-radius: 10px;
+    width: 320px;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.cardHero:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 0 25px #ffcc00;
+}
+
+.title {
+    color: #ffcc00;
+    text-align: center;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.details {
+    font-size: 0.9rem;
+    color: #e0e0e0;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.details strong {
+    color: #ffaa00;
+}
+
+.btnDelete {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(90deg, #ff3300, #cc0000);
+    border: none;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.btnDelete:hover {
+    background: linear-gradient(90deg, #ff5555, #ff0000);
+    transform: scale(1.03);
+    box-shadow: 0 0 10px #ff0000cc;
+}

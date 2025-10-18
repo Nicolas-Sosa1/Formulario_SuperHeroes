@@ -1,0 +1,99 @@
+.formContainer {
+    background: rgba(20, 20, 20, 0.9);
+    border: 2px solid #f1c40f;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+    width: 420px;
+    margin: 2rem auto;
+    padding: 2rem;
+    color: #fff;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(6px);
+    animation: popIn 0.8s ease;
+}
+
+.formContainer:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 35px rgba(255, 215, 0, 0.6);
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.title {
+    font-family: 'Bebas Neue', 'Poppins', sans-serif;
+    color: #f1c40f;
+    text-shadow: 0 0 10px rgba(255, 204, 0, 0.7);
+    letter-spacing: 1px;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+
+label {
+    display: block;
+    text-align: left;
+    color: #f8f9fa;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 0.8rem;
+    border: 1px solid #f1c40f;
+    border-radius: 6px;
+    background: #222;
+    color: #fff;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ffd700;
+    box-shadow: 0 0 10px rgba(255, 255, 0, 0.4);
+}
+
+
+button {
+    width: 100%;
+    background: linear-gradient(90deg, #f39c12, #e67e22);
+    color: #fff;
+    font-weight: 600;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #ffcc00, #ff8800);
+    box-shadow: 0 0 20px rgba(255, 200, 0, 0.6);
+    transform: scale(1.03);
+}
+
+
+.text-danger {
+    color: #ff4d4d;
+    font-size: 0.85rem;
+    text-align: left;
+    margin-top: -5px;
+    margin-bottom: 10px;
+    font-style: italic;
+}
